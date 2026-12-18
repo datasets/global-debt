@@ -3,7 +3,8 @@ import csv, json, os
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 A, D = os.path.join(ROOT, "archive"), os.path.join(ROOT, "data")
-SERIES = [("household_debt", "HH_ALL"), ("nonfinancial_corporate_debt", "NFC_ALL"), ("private_debt_loans_securities", "PVD_LS"),
+SERIES = [("household_debt", "HH_ALL"), ("nonfinancial_corporate_debt", "NFC_ALL"),
+          ("household_debt_loans_securities", "HH_LS"), ("nonfinancial_corporate_debt_loans_securities", "NFC_LS"), ("private_debt_loans_securities", "PVD_LS"),
           ("general_government_debt", "GG_DEBT_GDP"), ("central_government_debt", "CG_DEBT_GDP")]
 names = {k: (v["label"] or k).strip() for k, v in json.load(open(os.path.join(A, "countries.json")))["countries"].items()}
 vals = {}

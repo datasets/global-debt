@@ -1,7 +1,7 @@
 {
   "name": "global-debt",
   "title": "Household, Corporate and Government Debt by Country, 1950-2024",
-  "description": "China's private debt has doubled since 2008, from 104% to 206% of GDP, far above the United States (143%), where household debt has fallen from 100% of GDP in 2007 to 71%. Household, corporate, private and government debt as a share of GDP for 190 economies from 1950 to 2024, from the IMF's Global Debt Database.",
+  "description": "China's private debt has nearly doubled since 2008, from 104% to 206% of GDP, far above the United States (143%), where household debt has fallen relative to GDP from 100% in 2007 to 71%. Household, corporate, private and government debt as a share of GDP for 190 economies from 1950 to 2024, from the IMF's Global Debt Database.",
   "status": "enriched",
   "version": "2025.9.0",
   "keywords": [
@@ -19,7 +19,7 @@
   "licenses": [
     {
       "name": "other-at",
-      "title": "IMF Special Terms for Statistical Data: users may download, copy, create derivative works, publish and distribute the data with attribution (\"Source: International Monetary Fund, Global Debt Database\"), without altering it in ways that affect its accuracy; commercial sale as a standalone product needs IMF permission.",
+      "title": "IMF Special Terms for Statistical Data: users may download, copy, create derivative works, publish and distribute the data with attribution (\"Source: International Monetary Fund, Global Debt Database, https://www.imf.org/external/datamapper/datasets/GDD\"), without intentionally altering its nature or accuracy, and should pass these terms on to their users; anyone selling it as a standalone product must tell buyers it is free from the IMF; for other commercial reuse ask copyright@imf.org.",
       "path": "https://www.imf.org/en/About/copyright-and-terms"
     }
   ],
@@ -65,17 +65,27 @@
           {
             "name": "household_debt",
             "type": "number",
-            "description": "Debt of households, all instruments, percent of GDP (44 economies; not available for China)."
+            "description": "Debt of households, all instruments, percent of GDP (44 economies, mostly advanced; not Australia, New Zealand, Hong Kong or China)."
           },
           {
             "name": "nonfinancial_corporate_debt",
             "type": "number",
-            "description": "Debt of nonfinancial corporations, all instruments, percent of GDP (44 economies)."
+            "description": "Debt of nonfinancial corporations, all instruments, percent of GDP (44 economies, mostly advanced)."
+          },
+          {
+            "name": "household_debt_loans_securities",
+            "type": "number",
+            "description": "Loans and debt securities owed by households, percent of GDP (86 economies, including China and Australia)."
+          },
+          {
+            "name": "nonfinancial_corporate_debt_loans_securities",
+            "type": "number",
+            "description": "Loans and debt securities owed by nonfinancial corporations, percent of GDP (86 economies)."
           },
           {
             "name": "private_debt_loans_securities",
             "type": "number",
-            "description": "Loans and debt securities owed by households and nonfinancial corporations together, percent of GDP (160 economies; a narrower measure than the sum of the two columns before)."
+            "description": "Loans and debt securities owed by households and nonfinancial corporations together, percent of GDP (160 economies; usually narrower than household plus corporate debt on all instruments)."
           },
           {
             "name": "general_government_debt",
@@ -98,7 +108,7 @@
   "views": [
     {
       "name": "private-debt-china-us",
-      "title": "China's private debt has doubled since 2008 and is far above America's",
+      "title": "China's private debt has nearly doubled since 2008 and is far above America's",
       "description": "Loans and debt securities owed by households and nonfinancial companies, percent of GDP, China (dark) and the United States (grey), 1950-2024.",
       "resourceName": "debt-by-country",
       "specType": "plot",
