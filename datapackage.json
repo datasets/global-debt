@@ -1,0 +1,178 @@
+{
+  "name": "global-debt",
+  "title": "Household, Corporate and Government Debt by Country, 1950-2024",
+  "description": "China's private debt has doubled since 2008, from 104% to 206% of GDP, far above the United States (143%), where household debt has fallen from 100% of GDP in 2007 to 71%. Household, corporate, private and government debt as a share of GDP for 190 economies from 1950 to 2024, from the IMF's Global Debt Database.",
+  "status": "enriched",
+  "version": "2025.9.0",
+  "keywords": [
+    "household debt by country",
+    "corporate debt by country",
+    "private debt to GDP",
+    "government debt to GDP",
+    "IMF Global Debt Database",
+    "China private debt",
+    "household debt as share of GDP",
+    "debt by sector",
+    "global debt",
+    "nonfinancial corporate debt"
+  ],
+  "licenses": [
+    {
+      "name": "other-at",
+      "title": "IMF Special Terms for Statistical Data: users may download, copy, create derivative works, publish and distribute the data with attribution (\"Source: International Monetary Fund, Global Debt Database\"), without altering it in ways that affect its accuracy; commercial sale as a standalone product needs IMF permission.",
+      "path": "https://www.imf.org/en/About/copyright-and-terms"
+    }
+  ],
+  "sources": [
+    {
+      "title": "International Monetary Fund, Global Debt Database (September 2025), via the IMF DataMapper API",
+      "path": "https://www.imf.org/external/datamapper/datasets/GDD"
+    },
+    {
+      "title": "IMF DataMapper API",
+      "path": "https://www.imf.org/external/datamapper/api/v1/indicators"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "resources": [
+    {
+      "name": "debt-by-country",
+      "path": "data/debt-by-country.csv",
+      "title": "Debt by sector, percent of GDP, by economy and year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "IMF economy code (ISO 3166-1 alpha-3 for countries)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Economy name as the IMF gives it."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year (end of year stock)."
+          },
+          {
+            "name": "household_debt",
+            "type": "number",
+            "description": "Debt of households, all instruments, percent of GDP (44 economies; not available for China)."
+          },
+          {
+            "name": "nonfinancial_corporate_debt",
+            "type": "number",
+            "description": "Debt of nonfinancial corporations, all instruments, percent of GDP (44 economies)."
+          },
+          {
+            "name": "private_debt_loans_securities",
+            "type": "number",
+            "description": "Loans and debt securities owed by households and nonfinancial corporations together, percent of GDP (160 economies; a narrower measure than the sum of the two columns before)."
+          },
+          {
+            "name": "general_government_debt",
+            "type": "number",
+            "description": "General government debt (central, state and local government and social security), percent of GDP (88 economies)."
+          },
+          {
+            "name": "central_government_debt",
+            "type": "number",
+            "description": "Central government debt, percent of GDP (174 economies)."
+          }
+        ],
+        "primaryKey": [
+          "iso3",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "private-debt-china-us",
+      "title": "China's private debt has doubled since 2008 and is far above America's",
+      "description": "Loans and debt securities owed by households and nonfinancial companies, percent of GDP, China (dark) and the United States (grey), 1950-2024.",
+      "resourceName": "debt-by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            220
+          ],
+          "label": "Private debt (% of GDP)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "private_debt_loans_securities",
+            "stroke": "#8b929d",
+            "filter": [
+              {
+                "field": "iso3",
+                "eq": "USA"
+              },
+              {
+                "field": "private_debt_loans_securities",
+                "notNull": true
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "private_debt_loans_securities",
+            "stroke": "#111827",
+            "filter": [
+              {
+                "field": "iso3",
+                "eq": "CHN"
+              },
+              {
+                "field": "private_debt_loans_securities",
+                "notNull": true
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2016,
+                "v": 212,
+                "t": "China 206%"
+              },
+              {
+                "year": 2016,
+                "v": 132,
+                "t": "United States 143%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 4
+          }
+        ]
+      }
+    }
+  ]
+}
