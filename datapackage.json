@@ -164,13 +164,13 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2016,
-                "v": 212,
+                "year": 2024,
+                "v": 214,
                 "t": "China 206%"
               },
               {
-                "year": 2016,
-                "v": 132,
+                "year": 2024,
+                "v": 128,
                 "t": "United States 143%"
               }
             ],
@@ -178,8 +178,8 @@
             "y": "v",
             "text": "t",
             "fontSize": 11,
-            "textAnchor": "start",
-            "dx": 4
+            "textAnchor": "end",
+            "dx": 0
           }
         ]
       }
