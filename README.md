@@ -3,7 +3,7 @@ Who owes the most, and has the borrowing moved from governments to households an
 ## What stands out
 
 - **China's private debt has nearly doubled since 2008.** Loans and bonds owed by Chinese households and companies rose from 104% of GDP in 2008 to 206% in 2024, far above the United States (143%). Household debt more than tripled, from 18% to 61% of GDP; company debt rose from 86% to 144%.
-- **American household debt has shrunk relative to the economy.** Counting all instruments, it peaked at 100% of GDP in 2007 and fell to 71% by 2024 (from 98% to 69% on loans and debt securities alone); in the UK it went from 106% in 2007 to 81%.
+- **American household debt has shrunk relative to the economy.** It peaked at 100% of GDP in 2007 and fell to 71% by 2024; in the UK it went from 106% in 2007 to 81%.
 - **The heaviest household borrowers are rich countries.** On loans and debt securities, Swiss households owe 125% of GDP, Australian 112%, Canadian 100% and Dutch 94%.
 - **Meanwhile government debt rose.** US general government debt went from 65% of GDP in 2007 to 121% in 2024; Japan's is 237%.
 
