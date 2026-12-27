@@ -1,4 +1,4 @@
-Who owes the most, and has the borrowing moved from governments to households and firms? This dataset gives debt as a share of GDP for households, nonfinancial companies and governments in 190 economies from 1950 to 2024, from the IMF's Global Debt Database.
+Swiss households owe more than their country's whole economy produces in a year. This dataset gives debt as a share of GDP for households, nonfinancial companies and governments in 190 economies from 1950 to 2024, from the IMF's Global Debt Database.
 
 ## What stands out
 

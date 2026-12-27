@@ -1,7 +1,7 @@
 {
   "name": "global-debt",
   "title": "Household, Corporate and Government Debt by Country, 1950-2024",
-  "description": "China's private debt has nearly doubled since 2008, from 104% to 206% of GDP, far above the United States (143%), where household debt has fallen from 100% of GDP in 2007 to 71%. Household, corporate, private and government debt as a share of GDP for 190 economies from 1950 to 2024, from the IMF's Global Debt Database.",
+  "description": "Swiss households owe more than their country's whole economy produces in a year. China's private debt has nearly doubled since 2008, from 104% to 206% of GDP, far above the United States (143%), where household debt has fallen from 100% of GDP in 2007 to 71%. Household, corporate, private and government debt as a share of GDP for 190 economies from 1950 to 2024, from the IMF's Global Debt Database.",
   "status": "enriched",
   "version": "2025.9.0",
   "keywords": [
